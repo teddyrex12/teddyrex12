@@ -1,12 +1,13 @@
-# Full-Stack Web Developer | Front-End & Back-End Development
+# こんにちは、テディです！ 👋
+*Konnichiwa! I'm Teddy.*
 
-Informatics Engineering graduate from **Politeknik Negeri Batam** with a GPA of **3.94**, passionate about developing modern, responsive, and functional web applications. Experienced in building user interfaces, developing application functionalities, managing databases, and collaborating with development teams.
+I'm an Informatics Engineering graduate from **Politeknik Negeri Batam** with a GPA of **3.94**, passionate about developing modern, responsive, and functional web applications. I have experience in front-end and back-end development, database management, and collaborating with development teams.
 
 ---
 
 ## 💼 Work Experience
 
-**Advanced Process Control (APC) — PT Infineon Technologies Batam** (Aug 2025 – Aug 2026)
+**Advanced Process Control (APC) Intern — PT Infineon Technologies Batam** (Aug 2025 – Aug 2026)
 
 - Developed APC Violation Report to centrally monitor daily and monthly violations across machines and production processes.
 - Developed APC Critical Alarm Report to monitor critical violations and support timely corrective actions.
@@ -20,48 +21,31 @@ Informatics Engineering graduate from **Politeknik Negeri Batam** with a GPA of 
 
 | Project | Category | Jobdesk | Description | Tech Stack |
 |---|---|---|---|---|
-| Data Retrieval Platform | Web Application | Team Leader, UI/UX Designer, Front-End Developer | A web-based platform for retrieving company and product data through an interface without manually writing SQL queries. | ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black) ![Node](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) |
-| Lecturer Performance Indicator Information System | Web Application | Full-Stack Developer, UI/UX Designer | A web-based system for managing and recapping lecturer performance indicators across academic years. | ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) |
-| Financial Report Management Application — Nge-eat | Web Application | Front-End Developer, UI/UX Designer | An application for managing financial reports and transactions from multiple online food delivery platforms. | ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) |
-| Wasewa — Car Rental Website | Front-End Web | Front-End Developer | A promotional website for a car rental service, developed by translating existing Figma designs into responsive web layouts. | ![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white) |
-| Mobile Phone & Accessories Sales Website | Web Application | Full-Stack Developer | A sales website featuring authentication, product catalogs, and product management functionality. | ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) |
-| Plain Clothes & Sweater Sales Application | Web Application | Team Leader, Full-Stack Developer | A clothing sales application featuring product catalogs, checkout functionality, and administrative product management. | ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?logo=bootstrap&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white) |
+| Lecturer Performance Indicator Information System | Web Application | Full-Stack Developer, UI/UX Designer | A web-based system for managing and recapping lecturer performance indicators across academic years. | Laravel, Tailwind CSS, MySQL |
+| Financial Report Management Application — Nge-eat | Web Application | Front-End Developer, UI/UX Designer | An application for managing financial reports and transactions from multiple online food delivery platforms. | Laravel, PHP, Tailwind CSS, MySQL |
+| Wasewa — Car Rental Website | Front-End Web | Front-End Developer | A promotional website for a car rental service, developed by translating Figma designs into responsive web layouts. | HTML, CSS |
+| Data Retrieval Platform | Web Application | Team Leader, UI/UX Designer, Front-End Developer | A web-based platform for retrieving company and product data without manually writing SQL queries. | React.js, Node.js, Python, PostgreSQL |
+| Mobile Phone & Accessories Sales Website | Web Application | Fullstack Developer | A sales website featuring authentication, product catalogs, and product management functionality. | Laravel, PHP, Tailwind CSS, MySQL |
+| Plain Clothes & Sweater Sales Application | Web Application | Team Leader, Full-Stack Developer | A clothing sales application featuring product catalogs, checkout functionality, and administrative product management. | PHP, Bootstrap, MySQL |
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 💻 Tech Stack & Tools
 
-**Frontend Development**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-**Backend Development**
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**Database**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**Tools & Design**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+| Category | Technologies & Tools |
+|---|---|
+| **Backend** | ![Laravel](https://img.shields.io/badge/laravel-FF2D20?logo=laravel&logoColor=white) ![PHP](https://img.shields.io/badge/php-777BB4?logo=php&logoColor=white) ![Node.js](https://img.shields.io/badge/node.js-339933?logo=nodedotjs&logoColor=white) |
+| **Frontend** | ![HTML5](https://img.shields.io/badge/html5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-1572B6?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-F7DF1E?logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/react-61DAFB?logo=react&logoColor=black) ![Tailwind CSS](https://img.shields.io/badge/tailwindcss-06B6D4?logo=tailwindcss&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-7952B3?logo=bootstrap&logoColor=white) |
+| **AI & Data** | ![Python](https://img.shields.io/badge/python-3776AB?logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white) ![Tableau](https://img.shields.io/badge/tableau-E97627?logo=tableau&logoColor=white) ![Excel](https://img.shields.io/badge/excel-217346?logo=microsoftexcel&logoColor=white) |
+| **Database & Tools** | ![MySQL](https://img.shields.io/badge/mysql-4479A1?logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/postgresql-4169E1?logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/git-F05032?logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-181717?logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?logo=visualstudiocode&logoColor=white) ![Figma](https://img.shields.io/badge/figma-F24E1E?logo=figma&logoColor=white) |
 
 ---
 
 ## 📫 Let's Connect!
 
 - 💼 LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/teddy-rexsyaldy-simanjuntak/)
-- 📧 Email: [Contact Me](teddyrexsyaldys04@gmail.com)
+- 📧 Email: [Contact Me](mailto:teddyrexsyaldys04@gmail.com)
+
+---
+
+⭐ *Thanks for visiting my profile!*
