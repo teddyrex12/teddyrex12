@@ -1,9 +1,7 @@
 # こんにちは、テディです！ 👋
 *Konnichiwa! I'm Teddy.*
 
----
-
-# Full-Stack Web Developer | Front-End & Back-End Development
+## Full-Stack Web Developer | Front-End & Back-End Development
 
 I'm an Informatics Engineering graduate from **Politeknik Negeri Batam** with a GPA of **3.94**, passionate about developing modern, responsive, and functional web applications. I have experience in front-end and back-end development, database management, and collaborating with development teams.
 
